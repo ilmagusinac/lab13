@@ -1,6 +1,6 @@
 # Public Holidays
 
-![CI](https://github.com/<your-username>/<your-repo>/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/ilmagusinac/lab13/actions/workflows/ci.yml/badge.svg)
 
 **Live:** https://<your-app>.up.railway.app   <!-- or https://<your-app>.onrender.com -->
 
